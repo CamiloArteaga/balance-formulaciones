@@ -2076,10 +2076,14 @@ window.BIBLIOTECA = [
   },
   {
     nombre: "Chontaduro",
-    alias: [],
+    alias: ["pulpa de chontaduro", "chontaduro en conserva", "pijuayo", "pupunha", "pejibaye"],
     tipo: "valores",
-    ref: "USDA Branded (ID: 2325255)",
+    ref: "USDA Branded (ID: 2325255) + USDA Branded (ID: 2475384) + TACO 2011 (596)",
     valores: {
+      hum: 54.5,
+      prot: 1.43,
+      cen: 0.7,
+      vitd: 715,
       grasa: 5.71,
       cho: 30.7,
       fib: 2.9,
@@ -2093,7 +2097,7 @@ window.BIBLIOTECA = [
       col: 0,
     },
     estado: "revisado",
-    nota: "ID de su bibliografía. USDA Branded (ID: 2325255): etiqueta Branded (porción 140 g). El ID 2475384 no trae vitamina D. La vitamina A de su fuente viene de TCAC (C016) y no se incluye.",
+    nota: "Tres fuentes. Grasa, saturada, trans, colesterol, carbohidratos, fibra, azúcares, Ca, Fe, K y Na: USDA Branded 2325255 (etiqueta, chontaduro en conserva, porción 140 g; ID de su bibliografía). Proteína (nitrógeno = proteína / 6,25) y vitamina D: USDA Branded 2475384 (etiqueta Goya, chontaduro en conserva; la vitamina D viene declarada como 28.600 UI por 100 g = 715 µg, valor de etiqueta). Humedad y cenizas: TACO 4.ª ed. 2011 (NEPA/UNICAMP), alimento 596 «Pupunha, cozida»; reproducción permitida citando la fuente. Las etiquetas Branded no traen humedad ni cenizas. La vitamina A de su fuente viene de TCAC (C016) y no se incluye.",
   },
   {
     nombre: "Cacao puro",
